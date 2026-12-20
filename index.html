@@ -355,7 +355,7 @@ a{color:var(--rose);text-decoration:none}
    below (Supabase → Project Settings → API). Leaving the placeholders keeps the app
    in offline mode. The anon key is safe to expose — Row Level Security protects data. */
 const SUPABASE_URL      = "https://ssbmyzftphxcuppbyhgg.supabase.co";  // ✅ filled in for you
-const SUPABASE_ANON_KEY = "sb_publishable_YFum8qW5rDmfSZiP4_wtGg_1PFbeB69";  // ⬅️ PASTE your anon / publishable key here (keep the quotes)
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNzYm15emZ0cGh4Y3VwcGJ5aGdnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc3OTgwMTUsImV4cCI6MjExMzM3NDAxNX0.bFx-vAnDJhmBd4lR5lF_VkUqQvzm10zmF-ipqtooVnY";  // ⬅️ PASTE your anon / publishable key here (keep the quotes)
 let sb=null, CLOUD=false, AUTH_USER=null;
 try{
   const m=String(SUPABASE_URL).trim().match(/^https:\/\/[a-z0-9-]+\.supabase\.co/i);
